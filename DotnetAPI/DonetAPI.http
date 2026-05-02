@@ -1,0 +1,6 @@
+@DonetAPI_HostAddress = http://localhost:5101
+
+GET {{DonetAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
